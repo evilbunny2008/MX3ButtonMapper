@@ -45,7 +45,9 @@ val appLocalesField: String = file("src/main/res").listFiles()!!
 android {
     namespace = "com.odiousapps.mx3buttonmapper"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     buildFeatures {
@@ -67,8 +69,8 @@ android {
         applicationId = "com.odiousapps.mx3buttonmapper"
         minSdk = 26
         targetSdk = 37
-        versionCode = 56
-        versionName = "0.0.56"
+        versionCode = 57
+        versionName = "0.0.57"
 
         buildConfigField("String[]", "APP_LOCALES", appLocalesField)
     }

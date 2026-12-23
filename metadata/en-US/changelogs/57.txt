@@ -1,0 +1,4 @@
+* Updated the build's Bouncy Castle dependency to 1.87 to pick up a
+  security fix -- no change to how the app behaves.
+* Updated the Android build tools, Kotlin, Gradle, Compose and other
+  libraries to their latest versions.

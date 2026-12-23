@@ -3,9 +3,9 @@
 # already live-verified for the sibling MX3 Launcher project (same
 # developer, same toolchain) -- see that project's README "Version
 # notes" section for how those were originally confirmed.
-agp = "9.5.1"
-kotlin = "2.4.21"
-composeBom = "2026.09.00"
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeBom = "2026.12.00"
 tvMaterial = "1.1.0"
 
 # Below this line: real, recently-current version numbers used as a
@@ -13,10 +13,10 @@ tvMaterial = "1.1.0"
 # source the way the ones above were. Android Studio will likely flag a
 # newer version being available on first sync -- worth accepting that
 # suggestion rather than treating these as pinned-for-a-reason.
-activityCompose = "1.13.0"
+activityCompose = "1.13.1"
 appcompat = "1.8.0"
-coreKtx = "1.19.1"
-lifecycleRuntimeKtx = "2.11.0"
+coreKtx = "1.20.0"
+lifecycleRuntimeKtx = "2.11.1"
 # tv-foundation's TvLazyRow/TvLazyColumn/etc are deprecated and folded
 # into standard compose-foundation as of Compose 1.7/1.8 (confirmed
 # during MX3 Launcher's development) -- it may not have a real stable
@@ -49,10 +49,10 @@ apacheHttpclient = "4.5.14"
 # signing), which has a critical advisory fixed in 1.85. All three
 # modules are pinned together since BC requires matching versions
 # across bcprov/bcpkix/bcutil.
-bouncycastle = "1.86"
+bouncycastle = "1.87"
 # AGP's commons-compress pulls in commons-lang3 3.16.0, which has an
 # uncontrolled-recursion advisory (CVE-2025-48924) fixed in 3.18.0.
-commonsLang3 = "3.21.0"
+commonsLang3 = "3.22.0"
 # AGP's play-policy/SDK-index tooling pulls in jose4j 0.9.5, which has a
 # denial-of-service advisory (compressed JWE) fixed in 0.9.6.
 jose4j = "0.9.7"
